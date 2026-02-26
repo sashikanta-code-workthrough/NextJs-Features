@@ -128,7 +128,7 @@ a.secondary {
   }
 
   .page {
-    --background: #000;
+    --background: #ededed;
     --foreground: #000;
 
     --text-primary: #ededed;
